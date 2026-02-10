@@ -1,13 +1,14 @@
 import { Router, Routes, Route } from "react-router-dom";
 import Navbar from "./Header/Navbar/Navbar";
 import Home from "./Pages/Home/Home";
-import About from "./pages/About/About";
-import Resume from "./pages/Resume/Resume";
-import Portfolio from "./pages/Portfolio/Portfolio";
-import Services from "./pages/Services/Services";
-import Contact from "./pages/Contact/Contact";
+import About from "./Pages/About/About";
+import Resume from "./Pages/Resume/Resume";
+import Portfolio from "./Pages/Portfolio/Portfolio";
+import Services from "./Pages/Services/Services";
+import Contact from "./Pages/Contact/Contact";
 import Homepage from "./Pages/Homepage/Homepage";
 import Footer from "./Header/Footer/Footer";
+
 
 function App() {
   return (
