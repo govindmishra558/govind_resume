@@ -8,6 +8,7 @@ import Services from "./Pages/Services/Services";
 import Contact from "./Pages/Contact/Contact";
 import Homepage from "./Pages/Homepage/Homepage";
 import Footer from "./Header/Footer/Footer";
+import ScrollToTopButton from "./Pages/ScrollToTopButton/ScrollToTopButton";
 
 
 function App() {
@@ -25,6 +26,8 @@ function App() {
         <Route path="/contact" element={<Contact />} />
       </Routes>
       <Footer /> 
+
+      <ScrollToTopButton />
     </>
   );
 }
